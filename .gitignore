@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/weights/*.pt
+models/weights/*.part
+outputs/*
+!outputs/.gitkeep
+*.log
+.env
